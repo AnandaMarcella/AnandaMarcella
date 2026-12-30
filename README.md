@@ -35,26 +35,6 @@
 | **Data & Automation** | Excel VBA & Macros, Power BI, SPSS 25, Dashboard Reporting |
 
 ---
-
-# 📂 Featured Projects
-
-* **NutriBase** – Sistem manajemen distribusi makanan bergizi gratis dengan monitoring real-time dan akses berbasis peran.
-* **MindMate AI** – Chatbot kesehatan mental berbasis AI (Next.js & Gemini AI) dengan fitur mood monitoring.
-* **SweetPine** – Sistem pemesanan produk UMKM berbasis web untuk optimasi penjualan dan akurasi pesanan.
-* **Finance System** – Otomasi sistem transaksi dan pelaporan keuangan menggunakan Excel VBA.
-
----
-
-# 🏆 Top Achievements
-
-* 🥇 **Juara 1 Hackathon KMIPN VII (2025)** – Tingkat Nasional di Politeknik Negeri Padang.
-* 🥇 **Juara 1 Lomba Menulis Artikel & Video Essay (2025)** – Kompetisi tingkat nasional.
-* 🥈 **Mahasiswa Berprestasi JTIK (2024)**
-* 🥈 **Juara 2 Lomba Esai Nasional (2024-2025)**
-* 📄 **Publikasi Ilmiah** –  SEMNASTERA 2025.
-
----
-
 # 🌐 Connect With Me
 
 <p align="center">
